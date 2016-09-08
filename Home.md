@@ -9,4 +9,11 @@ Here are pages that are under construction
 <Insert links here>
 
 Planned for future:
++ More elements!
++ Spell casting!
++ More monsters!
++ More floors!
++ A McGuffin to acquire!
++ Other uses for elements!
++ Items!
 <Insert links here>
